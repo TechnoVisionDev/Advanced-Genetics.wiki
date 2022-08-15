@@ -1,7 +1,7 @@
 # DNA Extractor
 Extracts one intact helix from the cell, the gene type on that helix is still unknown and must be decoded.
 
-Default power use: 20rf/t   
+Default power use: 20 E/t   
 Max overclockers: 5
 
 ![DNAExtractor](http://imgur.com/bxG3X1b.jpeg)
