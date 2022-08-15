@@ -7,7 +7,7 @@
 * [Commands](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Commands)
 * [Mutations](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Mutations)
 * Items
-  * [Scalpels](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Scrapers)
+  * [Scalpels](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Scalpels)
   * [Glass Syringe](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Glass-Syringe)
   * [Metal Syringe](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Metal-Syringe)
   * [Plasmid](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Plasmid)
