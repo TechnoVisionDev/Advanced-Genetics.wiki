@@ -1,4 +1,4 @@
-Release you inner Mad Scientist... Starting in v1.15 mutations are introduced to add an extra layer of OP-ness to the mod, and an extra layer of grinding... Mutations start with the brewing of several potions in your genetics lab.
+Mutations add an extra layer of OP-ness to the mod, and an extra layer of grinding... Mutations start with the brewing of several potions in your genetics lab.
 
 ## Potion Basics
 All potions are preformed in a Brewing Stand or the new [Incubator](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Incubator).  Some potions **require** the Incubator.  The general progression of brewing is:
