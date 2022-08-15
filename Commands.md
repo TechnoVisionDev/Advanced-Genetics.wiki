@@ -1,4 +1,4 @@
-Starting in v1.15, commands have been introduced to replace the Debugger tool item.  These commands require OPs Level 2 to execute.  
+Commands allow you to easily add and remove genes without needing to use any items.
 
 ## Add
 Syntax: /gene add [player] [all | <gene...>]
