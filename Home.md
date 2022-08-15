@@ -1,8 +1,8 @@
-Welcome to the Advanced Genetics wiki, to get started with this mod, go to the Getting Started section.
+Welcome to the Advanced Genetics wiki, to get started with this mod, head to the Getting Started section.
 
 This mod is based on the 1.7.10 mod [Advanced Genetics](http://ag.teamdna.de/) by TeamDNA and the 1.12.2 mod [Genetics Reborn](https://www.curseforge.com/minecraft/mc-mods/genetics-reborn) by TheUnderTaker11_.
 
-### Any recipes for basic machines/items will be in REI, the only "recipes" you will find in this wiki is what you use each of the machine blocks for.
+### All recipes for machines/items can be found in REI. This wiki focuses more on how to use each machine.
 
 If you have any bugs/issues, report them in the [issues](https://github.com/TechnoVisionDev/Advanced-Genetics/issues) section of this GitHub.
 
