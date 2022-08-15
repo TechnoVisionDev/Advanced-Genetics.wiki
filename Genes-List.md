@@ -1,4 +1,4 @@
-Staring with v1.15 Genes are broken up into three categories, Basic Genes, Mutations, and Viruses.  Mutations are stronger versions of regular genes, or certain genes that are very OP (like Flight).  Viruses are genes that grant you negative effects until you die, or remove the virus with "The Cure"
+Genes are broken up into three categories, Basic Genes, Mutations, and Viruses.  Mutations are stronger versions of regular genes, or certain genes that are very OP (like Flight). Viruses are genes that grant you negative effects until you die, or remove the virus with "The Cure"
 
 ## Basic Genes
 
