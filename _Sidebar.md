@@ -16,7 +16,7 @@
   * [Anti Field Orb](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Anti-Field-Orb)
 * Blocks/Machines
   * [Coal Generator](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Coal-Generator)
-  * [Cell Analyser](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Cell-Analyser)
+  * [Cell Analyzer](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Cell-Analyzer)
   * [DNA Extractor](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/DNA-Extractor)
   * [DNA Decrypter](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/DNA-Decrypter)
   * [Plasmid Infuser](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Plasmid-Infuser)
