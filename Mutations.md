@@ -1,7 +1,7 @@
 Mutations add an extra layer of OP-ness to the mod, and an extra layer of grinding... Mutations start with the brewing of several potions in your genetics lab.
 
 ## Potion Basics
-All potions are preformed in a Brewing Stand or the new [Incubator](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Incubator).  Some potions **require** the Incubator.  The general progression of brewing is:
+All potions are preformed in a Brewing Stand or the new [Incubator](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Incubator).  Some potions **require** the Incubator.  The general progression of brewing is:
 
 **Substrate** Tier 0 potion, used to duplicate organic cells.  This is the root of all other potions.
 
