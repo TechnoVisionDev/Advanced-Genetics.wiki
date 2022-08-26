@@ -12,7 +12,6 @@
   * [Plasmid](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Plasmid)
   * [Anti Plasmid](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Anti-Plasmid)
   * [Dragon Health Crystal](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Dragon-Health-Crystal)
-  * [Anti Field Orb](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Anti-Field-Orb)
 * Blocks/Machines
   * [Coal Generator](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Coal-Generator)
   * [Cell Analyzer](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Cell-Analyzer)
