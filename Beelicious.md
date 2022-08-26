@@ -1,0 +1,3 @@
+Players can right-click you every 5 minutes with a glass bottle to receive some honey. Don't ask where the honey comes from....
+
+Dropped by: Bee
