@@ -1,4 +1,7 @@
-## Basic Genes
+The following genes can be discovered by placing cells in the DNA Extractor.
+There is a 50% chance to get either a basic gene or one of the specialty genes below.
+
+## All Genes
 - [Climb Walls](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Climb-Walls)
 - [Dragon's Breath](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Dragons-Breath-Gene)
 - [Eat Grass](https://github.com/TheUnderTaker11/GeneticsReborn/wiki/Eat-Grass)
