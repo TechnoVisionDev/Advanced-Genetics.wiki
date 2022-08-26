@@ -10,16 +10,8 @@ This is going to overall be very similar to the original process, but there are 
 
 4. Shift right-click the syringe and boom, you now have the gene in your body! (Some genes might take a second or two to come into effect.)
 
-## Giving Genes to Living Creatures
-**Warning, this will use more server/CPU resources when it is enabled in the config. This can't be helped due to the nature of giving genes to every entity loaded in the world.**    
-
-To give other living creatures a gene is simple. Right-click with the [Metal Syringe](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Metal-Syringe) to draw an animals blood. Then, inject the finished plasmid into that syringe, and shift right-click to put the blood back in that animal.
-
 ## Automation
 Machines can input and output from any side. Input/Output works with any mods that add item pipes, or you could just use vanilla hoppers.
 
 ## Removing Genes
 Removing genes is easy, all you do is get a finished plasmid and combine it with an [Anti Plasmid](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Anti-Plasmid) in a crafting grid. Then inject the plasmid into your syringe like you would a normal finished plasmid.
-
-## Cloning Entities
-Cloning entities is simple, just scrape an entity with the [Metal Scalpel](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Scalpels) and put that organic matter in the [Cloning Machine](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Cloning-Machine). It will use the organic matter to spawn the mob above the machine.
