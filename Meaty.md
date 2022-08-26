@@ -1,7 +1,3 @@
-You can be sheared by another player for Raw Pork Chops.
+You can be sheared by another player for Raw Pork Chops every 15 seconds.
 
-Dropped by: Pig
-
-## Mutation
-
-With Meaty II, you will drop a cooked pork chop every 5-7 minutes.
+Dropped by: Pig, Polar Bear, Panda
