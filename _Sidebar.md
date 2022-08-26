@@ -11,7 +11,6 @@
   * [Anti Plasmid](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Anti-Plasmid)
   * [Dragon Health Crystal](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Dragon-Health-Crystal)
 * Blocks/Machines
-  * [Coal Generator](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Coal-Generator)
   * [Cell Analyzer](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Cell-Analyzer)
   * [DNA Extractor](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/DNA-Extractor)
   * [DNA Decrypter](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/DNA-Decrypter)
