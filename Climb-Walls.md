@@ -1,3 +1,3 @@
-You are now able to climb straight up vertical surfaces.  Unlike ladders you cannot hold yourself on a vertical side, you will begin to fall back to earth.
+You are now able to climb straight up vertical surfaces like a spider, similar to how ladders work.
 
 Dropped by: Spider
