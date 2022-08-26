@@ -2,7 +2,7 @@ This is going to overall be very similar to the original process, but there are 
 
 ## Getting Genes
 ### NOTE: You will want powergen from other E generating mods such as [Tech Reborn](https://www.curseforge.com/minecraft/mc-mods/techreborn), [Modern Industrialization](https://www.curseforge.com/minecraft/mc-mods/modern-industrialization), [Extra Generators](https://www.curseforge.com/minecraft/mc-mods/extra-generators), etc.
-1. The first thing you want to make is a [Metal Scalpel](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Scalpels). This will allow you to scrape mobs and get a chunk of organic matter from them. While you are at it go ahead and make the [Glass Syringe](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Glass-Syringe), this will allow you to take your own blood to be infused with the genes later.
+1. The first thing you want to make is a [Metal Scalpel](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Scalpels). This will allow you to scrape mobs and get a chunk of organic matter from them. While you are at it go ahead and make the [Syringe](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Syringe), this will allow you to take your own blood to be infused with the genes later.
 
 2. Next you will want to create these machines to process the organic matter: [Cell Analyzer](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Cell-Analyzer), [DNA Extractor](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/DNA-Extractor), [DNA Decrypter](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/DNA-Decrypter), and [Plasmid Infuser](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Plasmid-Infuser). These in order will turn your organic matter into a finished Plasmid.
 
