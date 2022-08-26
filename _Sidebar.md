@@ -1,11 +1,9 @@
 # Genetics Reborn
 * [Home](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki)
   * [Getting Started](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Getting-Started-with-Genetics-Reborn)
-  * [Cloning](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Cloning)
   * [Hard Mode](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Hard-Mode)
 * [Genes List](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Genes-List)
 * [Commands](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Commands)
-* [Mutations](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Mutations)
 * Items
   * [Scalpels](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Scalpels)
   * [Syringe](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Syringe)
@@ -20,7 +18,3 @@
   * [Plasmid Infuser](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Plasmid-Infuser)
   * [Blood Purifier](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Blood-Purifier)
   * [Plasmid Injector](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Plasmid-Injector)
-  * [Cloning Machine](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Cloning-Machine)
-  * [Anti Field Block](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Anti-Field-Block)
-  * [Incubator](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Incubator)
-  * [Air Dispersal Device](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Air-Dispersal)
