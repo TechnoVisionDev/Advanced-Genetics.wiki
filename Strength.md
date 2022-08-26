@@ -1,7 +1,4 @@
 # Strength
-Having this gene gives you a permanent strength I buff.(Added v0.21)
+Having this gene gives you a permanent Strength I potion effect.
 
-Dropped by: Polar Bear
-
-## Mutation
-This gene can be mutated to provide Strength II
+Dropped by: Polar Bear, Warden
