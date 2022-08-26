@@ -9,7 +9,7 @@ If you have any bugs/issues, report them in the [issues](https://github.com/Tech
 If you have any questions, comments, or suggestions, message me on Discord TechnoVision#6657. I'll get back to you as soon as I can.    
 
 ## Downloads
-MC 1.19.2 - https://www.curseforge.com/minecraft/mc-mods/advanced-genetics/files
+MC 1.19.2 - https://www.curseforge.com/minecraft/mc-mods/advanced-genetics-fabric/files
 
 # Modpack Permissions-
 
