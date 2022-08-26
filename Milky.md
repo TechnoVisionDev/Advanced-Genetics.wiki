@@ -1,4 +1,4 @@
 # Milky
-With this gene you are able to be milked just like a cow. Either other players can milk you or you can use blocks like [Extra Utilities'](https://minecraft.curseforge.com/projects/extra-utilities) mechanical user.
+With this gene you are able to be milked just like a cow by other players every 15 seconds.
 
 Dropped by: Cow
