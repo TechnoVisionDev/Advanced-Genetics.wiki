@@ -1,6 +1,3 @@
-Gives your the resistance II status effect.
+Gives you the Resistance I potion effect permanently.
 
-Dropped by: Shulker, Zombie.
-
-## Mutation
-This gene can be upgraded to Resistance IV thru mutation
+Dropped by: Shulker, Zombie
