@@ -32,7 +32,6 @@ There is a 50% chance to get either a basic gene or one of the specialty genes b
 - [Shoot Fireballs](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Shoot-Fireballs)
 - [Slimy](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Slimy)
 - [Speed](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Speed)
-- [Step Assist](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Step-Assist)
 - [Strength](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Strength)
 - [Teleport](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Teleport)
 - [Water Breathing](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Water-Breathing)
