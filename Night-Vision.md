@@ -1,4 +1,4 @@
 # Night Vision
-This gene will give you a permanent night vision potion effect.(At least until it is removed.)
+This gene will give you a permanent night vision potion effect.
 
-Dropped by: Bat, Spider, Cave Spider
+Dropped by: Bat, Spider, Cave Spider, Phantom, Warden
