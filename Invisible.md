@@ -1,4 +1,3 @@
-You are invisible.  That is, you have the effect of the invisibility potion permanently.
+You are invisible. That is, you have the effect of the invisibility potion permanently.
 
-## Mutation
-This gene is ONLY available as a mutation
+Dropped by: Phantom
