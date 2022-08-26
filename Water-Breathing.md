@@ -1,4 +1,4 @@
 # Water Breathing
-You will not run out of breath underwater.
+You will no longer run out of breath underwater.
 
-Dropped by: Squid, Guardian
+Dropped by: Squid, Guardian, Drowned
