@@ -20,7 +20,6 @@ There is a 50% chance to get either a basic gene or one of the specialty genes b
 - [Luck](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Luck)
 - [Meaty](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Meaty)
 - [Milky](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Milky)
-- [More Hearts](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/More-Hearts)
 - [Mob Sight](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Mob-Sight)
 - [Night Vision](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Night-Vision)
 - [No Fall Damage](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/No-Fall-Damage)
