@@ -8,8 +8,7 @@
 * [Mutations](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Mutations)
 * Items
   * [Scalpels](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Scalpels)
-  * [Glass Syringe](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Glass-Syringe)
-  * [Metal Syringe](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Metal-Syringe)
+  * [Syringe](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Syringe)
   * [Plasmid](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Plasmid)
   * [Anti Plasmid](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Anti-Plasmid)
   * [Dragon Health Crystal](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Dragon-Health-Crystal)
