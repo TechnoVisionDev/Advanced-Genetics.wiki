@@ -35,6 +35,7 @@ There is a 50% chance to get either a basic gene or one of the specialty genes b
 - [Strength](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Strength)
 - [Teleport](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Teleport)
 - [Water Breathing](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Water-Breathing)
+- [Web Walking](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Web-Walking)
 - [Wooly](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Wooly)
 - [Wither Hit](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Wither-Hit)
 - [Wither Resistance](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Wither-Resistance)
