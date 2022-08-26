@@ -11,7 +11,6 @@ There is a 50% chance to get either a basic gene or one of the specialty genes b
 - [Fire Proof](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Fire-Proof)
 - [Flight](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Flight)
 - [Haste](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Haste)
-- [Item Attraction Field](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Item-Attraction-Field)
 - [Infinity](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Infinity)
 - [Invisible](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Invisible)
 - [Jump Boost](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Jump-Boost)
