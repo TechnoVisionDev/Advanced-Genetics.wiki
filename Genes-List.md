@@ -2,6 +2,7 @@ The following genes can be discovered by placing cells in the DNA Extractor.
 There is a 50% chance to get either a basic gene or one of the specialty genes below.
 
 ## All Genes
+- [Beelicious](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Beelicious)
 - [Climb Walls](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Climb-Walls)
 - [Dragon's Breath](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Dragons-Breath-Gene)
 - [Dragon's Health](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Ender-Dragons-Health)
