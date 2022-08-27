@@ -1,4 +1,4 @@
-Hard mode is an optional mode that is disabled by default. It can be turned on by changing the setting in the configuration file. Hard mode is intended for those that feel like some of genes are too OP or for people playing with mod packs that make automation easy and want an additional challenge.
+Hard mode is an optional mode that is disabled by default. It can be turned on in the configuration file by changing the setting to `hardMode=true`. Hard mode is intended for those that feel like obtaining genes is too easy.
 
-Currently hard mode will do the following when active:
+Hard mode will do the following when active:
 * Basic Genes will no longer grant +1 to your plasmid, you must use the exact match gene for +2
