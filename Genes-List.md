@@ -5,7 +5,7 @@ There is a 50% chance to get either a basic gene or one of the specialty genes b
 - [Beelicious](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Beelicious)
 - [Climb Walls](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Climb-Walls)
 - [Dragon's Breath](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Dragons-Breath-Gene)
-- [Dragon's Health](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Ender-Dragons-Health)
+- [Dragon's Health](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Dragons-Health)
 - [Eat Grass](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Eat-Grass)
 - [Emerald Heart](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Emerald-Heart)
 - [Explosive Exit](https://github.com/TechnoVisionDev/Advanced-Genetics/wiki/Explosive-Exit)
